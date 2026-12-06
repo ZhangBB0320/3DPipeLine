@@ -1,0 +1,588 @@
+[
+ {
+  "id": "01-1_Grab3D_warehouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/warehouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\01-1_Grab3D_warehouse"
+ },
+ {
+  "id": "01-2_Grab3D_garden-shed",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/garden-shed/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\01-2_Grab3D_garden-shed"
+ },
+ {
+  "id": "02-1_Grab3D_warehouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/warehouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\02-1_Grab3D_warehouse"
+ },
+ {
+  "id": "03-1_Grab3D_garden-shed",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/garden-shed/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\03-1_Grab3D_garden-shed"
+ },
+ {
+  "id": "03-2_Grab3D_warehouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/warehouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\03-2_Grab3D_warehouse"
+ },
+ {
+  "id": "04-1_Grab3D_gatehouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/gatehouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\04-1_Grab3D_gatehouse"
+ },
+ {
+  "id": "05-1_Grab3D_stone-house",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/stone-house/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\05-1_Grab3D_stone-house"
+ },
+ {
+  "id": "06-1_Grab3D_ticket-booth",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/ticket-booth/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\06-1_Grab3D_ticket-booth"
+ },
+ {
+  "id": "07-1_Grab3D_trash-can",
+  "site": "Grab3D",
+  "ok": true,
+  "why": "已下载；该模型无独立法线贴图（含 basecolor/roughness/metallic）",
+  "url": "https://grab3d.com/models/city/trash-can/",
+  "files": 6,
+  "has_normal": false,
+  "path": "C:/Users/bobinzhang/Downloads/森林公园模型候选\\07-1_Grab3D_trash-can"
+ },
+ {
+  "id": "08-1_Grab3D_canteen",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/canteen/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\08-1_Grab3D_canteen"
+ },
+ {
+  "id": "09-1_Grab3D_canteen",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/canteen/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\09-1_Grab3D_canteen"
+ },
+ {
+  "id": "10-1_Grab3D_canteen",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/canteen/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\10-1_Grab3D_canteen"
+ },
+ {
+  "id": "11-1_Grab3D_solar-panel",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/electronics/solar-panel/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\11-1_Grab3D_solar-panel"
+ },
+ {
+  "id": "11-2_Grab3D_solar-panel-array",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/sci-fi/solar-panel-array/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\11-2_Grab3D_solar-panel-array"
+ },
+ {
+  "id": "12-1_Grab3D_apartment-building",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/apartment-building/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\12-1_Grab3D_apartment-building"
+ },
+ {
+  "id": "13-1_Grab3D_walk-up-apartment",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 9,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/walk-up-apartment/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\13-1_Grab3D_walk-up-apartment"
+ },
+ {
+  "id": "14-1_Grab3D_apartment-building",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/apartment-building/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\14-1_Grab3D_apartment-building"
+ },
+ {
+  "id": "15-1_Grab3D_subway-station-entrance",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/subway-station-entrance/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\15-1_Grab3D_subway-station-entrance"
+ },
+ {
+  "id": "16-1_Grab3D_gazebo",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/gazebo/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\16-1_Grab3D_gazebo"
+ },
+ {
+  "id": "16-2_Grab3D_circus-tent",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 15,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/circus-tent/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\16-2_Grab3D_circus-tent"
+ },
+ {
+  "id": "17-1_Grab3D_a-frame-tent",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 15,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/a-frame-tent/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\17-1_Grab3D_a-frame-tent"
+ },
+ {
+  "id": "17-2_Grab3D_a-frame-cabin",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/a-frame-cabin/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\17-2_Grab3D_a-frame-cabin"
+ },
+ {
+  "id": "18-1_Grab3D_straw-hut",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/straw-hut/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\18-1_Grab3D_straw-hut"
+ },
+ {
+  "id": "18-2_Grab3D_thatched-cottage",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/thatched-cottage/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\18-2_Grab3D_thatched-cottage"
+ },
+ {
+  "id": "19-1_Grab3D_park-bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/park-bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\19-1_Grab3D_park-bench"
+ },
+ {
+  "id": "20-1_Grab3D_armchair",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/armchair/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\20-1_Grab3D_armchair"
+ },
+ {
+  "id": "21-1_Grab3D_log-bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/log-bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\21-1_Grab3D_log-bench"
+ },
+ {
+  "id": "21-2_Grab3D_bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\21-2_Grab3D_bench"
+ },
+ {
+  "id": "22-1_Grab3D_bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\22-1_Grab3D_bench"
+ },
+ {
+  "id": "22-2_Grab3D_log-bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/log-bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\22-2_Grab3D_log-bench"
+ },
+ {
+  "id": "23-1_Grab3D_bench",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/bench/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\23-1_Grab3D_bench"
+ },
+ {
+  "id": "24-1_Grab3D_airport-terminal",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/airport-terminal/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\24-1_Grab3D_airport-terminal"
+ },
+ {
+  "id": "25-1_Grab3D_office-building",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 15,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/office-building/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\25-1_Grab3D_office-building"
+ },
+ {
+  "id": "25-2_Grab3D_modern-house",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/modern-house/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\25-2_Grab3D_modern-house"
+ },
+ {
+  "id": "26-1_Grab3D_mixed-use-building",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/mixed-use-building/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\26-1_Grab3D_mixed-use-building"
+ },
+ {
+  "id": "26-2_Grab3D_office-tower",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/office-tower/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\26-2_Grab3D_office-tower"
+ },
+ {
+  "id": "27-1_Grab3D_hangar",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/hangar/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\27-1_Grab3D_hangar"
+ },
+ {
+  "id": "27-2_Grab3D_warehouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/warehouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\27-2_Grab3D_warehouse"
+ },
+ {
+  "id": "28-1_Grab3D_barn",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/barn/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\28-1_Grab3D_barn"
+ },
+ {
+  "id": "28-2_Grab3D_garden-shed",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/garden-shed/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\28-2_Grab3D_garden-shed"
+ },
+ {
+  "id": "29-1_Grab3D_wooden-fence",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/wooden-fence/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\29-1_Grab3D_wooden-fence"
+ },
+ {
+  "id": "29-2_Grab3D_metal-fence",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/metal-fence/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\29-2_Grab3D_metal-fence"
+ },
+ {
+  "id": "30-1_Grab3D_picnic-table",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/furniture/picnic-table/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\30-1_Grab3D_picnic-table"
+ },
+ {
+  "id": "31-1_Grab3D_flower-planter",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/nature/flower-planter/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\31-1_Grab3D_flower-planter"
+ },
+ {
+  "id": "32-1_Grab3D_street-planter",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/street-planter/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\32-1_Grab3D_street-planter"
+ },
+ {
+  "id": "33-1_Grab3D_flower-planter",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/nature/flower-planter/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\33-1_Grab3D_flower-planter"
+ },
+ {
+  "id": "34-1_Grab3D_greenhouse",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/buildings/greenhouse/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\34-1_Grab3D_greenhouse"
+ },
+ {
+  "id": "35-1_Grab3D_cargo-ship",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/vehicles/cargo-ship/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\35-1_Grab3D_cargo-ship"
+ },
+ {
+  "id": "35-2_Grab3D_tugboat",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/vehicles/tugboat/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\35-2_Grab3D_tugboat"
+ },
+ {
+  "id": "36-1_Grab3D_lantern-post",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/props/lantern-post/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\36-1_Grab3D_lantern-post"
+ },
+ {
+  "id": "37-1_Grab3D_street-light",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 9,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/street-light/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\37-1_Grab3D_street-light"
+ },
+ {
+  "id": "37-2_Grab3D_spooky-lamp-post",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 11,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/spooky-lamp-post/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\37-2_Grab3D_spooky-lamp-post"
+ },
+ {
+  "id": "38-1_Grab3D_ferry",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/vehicles/ferry/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\38-1_Grab3D_ferry"
+ },
+ {
+  "id": "38-2_Grab3D_cruise-ship",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/vehicles/cruise-ship/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\38-2_Grab3D_cruise-ship"
+ },
+ {
+  "id": "39-1_Grab3D_roller-coaster",
+  "site": "Grab3D",
+  "ok": true,
+  "files": 7,
+  "has_normal": true,
+  "url": "https://grab3d.com/models/city/roller-coaster/",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\39-1_Grab3D_roller-coaster"
+ },
+ {
+  "id": "07-2_PolyHaven_tree_stump_01",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/tree_stump_01",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\07-2_PolyHaven_tree_stump_01",
+  "why": ""
+ },
+ {
+  "id": "13-2_PolyHaven_modular_urban_apartments_facade",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 14,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/modular_urban_apartments_facade",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\13-2_PolyHaven_modular_urban_apartments_facade",
+  "why": ""
+ },
+ {
+  "id": "19-2_PolyHaven_modular_street_seating",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 14,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/modular_street_seating",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\19-2_PolyHaven_modular_street_seating",
+  "why": ""
+ },
+ {
+  "id": "20-2_PolyHaven_chinese_armchair",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/chinese_armchair",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\20-2_PolyHaven_chinese_armchair",
+  "why": ""
+ },
+ {
+  "id": "30-2_PolyHaven_wooden_picnic_table",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 8,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/wooden_picnic_table",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\30-2_PolyHaven_wooden_picnic_table",
+  "why": ""
+ },
+ {
+  "id": "31-2_PolyHaven_planter_box_03",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/planter_box_03",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\31-2_PolyHaven_planter_box_03",
+  "why": ""
+ },
+ {
+  "id": "32-2_PolyHaven_planter_pot_clay",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/planter_pot_clay",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\32-2_PolyHaven_planter_pot_clay",
+  "why": ""
+ },
+ {
+  "id": "33-2_PolyHaven_planter_box_01",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/planter_box_01",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\33-2_PolyHaven_planter_box_01",
+  "why": ""
+ },
+ {
+  "id": "36-2_PolyHaven_street_lamp_01",
+  "site": "Poly Haven",
+  "ok": true,
+  "files": 5,
+  "res": "2k",
+  "url": "https://polyhaven.com/a/street_lamp_01",
+  "path": "C:\\Users\\bobinzhang\\Downloads\\森林公园模型候选\\36-2_PolyHaven_street_lamp_01",
+  "why": ""
+ }
+]
